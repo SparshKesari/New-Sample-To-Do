@@ -8,3 +8,6 @@ dist
 TESTS/playwright-report/
 TESTS/test-results/
 TESTS/blob-report/
+
+# Test-tooling working directory
+.testmuai/
